@@ -1,0 +1,113 @@
+
+body {
+    margin: 0;
+    font-family: "Croissant One", serif;
+    text-align: center;
+    color: #fff;
+    background: linear-gradient(#c43670, #a20245);
+}
+
+h1{
+    font-size: 30px;
+    background-color: #8e244e;
+    padding: 20px;
+}
+
+
+#header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 80px;
+}
+
+.about{
+    border: 2px solid #ffb2d2;
+    border-radius: 40px;
+    padding: 40px 60px;
+}
+
+#derby-img{
+    width: 300px;
+    border-radius: 30px;
+    border: 6px solid #efb0c9;
+    box-shadow: 3px 0px 40px #ffffff;
+}
+
+.about-text{
+    margin-top: 20px;
+}
+
+#bday-age, #bday-date {
+    margin: 10px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    color: #8e244e;
+    background-color: #efb0c9;
+}
+
+
+/* GIFT SECTION */
+
+.gift-section{
+    margin: 10px 20px 40px 20px;
+}
+
+.gift-title{
+    margin: 20px 50px;
+    font-size: 22px;
+}
+
+.gift-hint{
+    margin: 0 0 30px 0;
+    color: #00ffff;
+}
+
+.gift-img{
+    background-image: url("./images/gift-cover.jpg");
+    background-size: cover;
+    width: 400px;    
+    height: 300px;
+    margin: 0 auto;
+    border: 6px solid #f3cc97;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#gift-happy-img:hover{
+    background-image: url("./images/happy.gif");
+}
+
+#gift-hot-img:hover{
+    background-image: url("./images/hot.gif");
+}
+
+#gift-genius-img:hover{
+    background-image: url("./images/perfect.gif");
+}
+
+#gift-celebrate-img:hover{
+    background-image: url("./images/celebrate.gif");
+}
+
+#gift-cheers-img{
+    height: 200px;
+    margin-bottom: 50px;
+}
+
+#gift-cheers-img:hover{
+    background-image: url("./images/cheers.gif");
+}
+
+
+#footer{
+    margin: 50px 0 0 0;
+    padding: 20px 40px;
+    font-size: 18px;
+    font-style: italic;
+    background-color: #730f37;
+}
+
+.course{
+    color:#fff ;
+}
